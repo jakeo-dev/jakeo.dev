@@ -27,7 +27,7 @@ export default function Pairckle() {
           title="Pairckle"
           desc="Rank your favorite things easily, accurately, and pairwisely."
           createDate="January 2025"
-          updateDate="August 2026"
+          updateDate="September 2026"
           logoImg="https://pairckle.jakeo.dev/pairckle-icon.png"
           logoBig
           toolsList={["Next.js", "React", "TypeScript", "Supabase"]}

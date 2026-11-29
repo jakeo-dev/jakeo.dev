@@ -27,7 +27,7 @@ export default function Everydle() {
           title="Everydle"
           desc="Every game of Wordle at the same time."
           createDate="May 2025"
-          updateDate="October 2025"
+          updateDate="November 2026"
           logoImg="https://everydle.jakeo.dev/favicon.ico"
           toolsList={["Next.js", "React", "TypeScript"]}
         />

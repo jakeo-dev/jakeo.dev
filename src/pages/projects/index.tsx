@@ -21,7 +21,7 @@ export default function Projects() {
 
       {/* current projects */}
       <div className="section">
-        <h1 className="sub0title mt-0 mb-2">Current projects</h1>
+        <h1 className="sub0title mt-0 mb-2">My projects</h1>
 
         <div className="block md:flex">
           <div className="w-full">

@@ -33,7 +33,7 @@ export default function Home({ track }: { track: TopTrackType | null }) {
         <meta property="og:title" content="Jake Orchanian" />
         <meta
           property="og:description"
-          content="I'm a Computer Science student at Cal Poly SLO who likes to build digital things."
+          content="I'm a Computer Science student at Cal Poly SLO who builds digital things."
         />
         <meta name="theme-color" content="#83b5d3" />
         <meta
