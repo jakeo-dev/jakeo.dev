@@ -125,14 +125,9 @@ export default function Everydle() {
           minutes solving the daily Wordle; just play all of them at once in one
           extremely long sitting, and never worry about missing a day again.
         </p>
-        <p className="text">
-          To improve performance and visibility, enable compact mode or switch
-          the input mode. You can also try to share your results.
-        </p>
         <p className="text mb-0">
-          How many words can you solve before getting bored and giving up?
+          In how few guesses can you solve every Wordle?
         </p>
-        <p className="subtext">My high score is 575.</p>
       </div>
     </>
   );
