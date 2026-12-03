@@ -1,9 +1,11 @@
+// ******** last.fm api now requires a pro subscription, so this no longer works
+
 import { NextApiRequest, NextApiResponse } from "next";
 import { getLastFmRaw } from "@/lib/lastfm";
 
 export default async function lastfm(
   req: NextApiRequest,
-  res: NextApiResponse
+  res: NextApiResponse,
 ) {
   try {
     const data = await getLastFmRaw();

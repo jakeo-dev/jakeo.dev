@@ -1,3 +1,5 @@
+// ******** last.fm api now requires a pro subscription, so this no longer works
+
 const LASTFM_API_URL =
   "https://ws.audioscrobbler.com/2.0/?method=user.gettoptracks";
 

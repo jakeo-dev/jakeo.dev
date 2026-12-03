@@ -1,3 +1,5 @@
+// ******** last.fm api now requires a pro subscription, so this no longer works
+
 import type { TopTrack } from "@/lib/lastfm";
 
 interface TopTrackProps {

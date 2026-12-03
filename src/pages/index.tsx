@@ -79,7 +79,16 @@ export default function Home({ track }: { track: TopTrackType | null }) {
           , with the most notable ones featured here on this website.
         </p>
         <p className="text">
-          My top song this month is <TopTrack track={track} />.
+          My top song this year is{" "}
+          <a
+            href="https://open.spotify.com/track/3csi3SryPTup0NhtRKidsm"
+            target="_blank"
+            className="link"
+            rel="noopener noreferrer"
+          >
+            When the Chips are Down
+          </a>{" "}
+          from Hadestown.
         </p>
       </div>
 
