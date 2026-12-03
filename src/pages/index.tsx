@@ -1,5 +1,4 @@
 import CommonHead from "@/components/CommonHead";
-import TopTrack from "@/components/TopTrack";
 import Image from "next/image";
 
 import type { GetStaticProps } from "next";

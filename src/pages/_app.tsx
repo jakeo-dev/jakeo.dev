@@ -18,8 +18,8 @@ import Header from "@/components/Header";
 export default function App({ Component, pageProps, router }: AppProps) {
   useEffect(() => {
     console.log(
-      "%cOMG HISIES!!!!!!!!!!!!!! 🐰🐰🐰🐰🐰",
-      "color: #8ca6bf; background-color: #f3f4f6; font-size:45px; border-radius:16px; padding:16px;",
+      "%cHI!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!",
+      "color: #5c7a96; background-color: #f3f4f6; font-size:45px; border-radius:16px; padding:16px;",
     );
   }, []);
 
